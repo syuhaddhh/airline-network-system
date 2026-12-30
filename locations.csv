@@ -1,0 +1,16 @@
+location_id,name,type,elevation,risk_level,supplies
+KUL,Kuala Lumpur International Airport,international_airport,69,2,vaccines|ppe|test_kits
+PEN,Penang International Airport,regional_airport,11,1,ppe
+BKI,Kota Kinabalu International Airport,quarantine_airport,10,3,ventilators|oxygen|vaccines
+KCH,Kuching International Airport,air_cargo_hub,89,2,ppe|test_kits
+LGK,Langkawi International Airport,isolation_airfield,30,4,none
+JHB,Senai International Airport,relay_airport,135,2,vaccines|ppe|oxygen
+IPH,Sultan Azlan Shah Airport,regional_airport,130,1,ppe|test_kits
+KBR,Sultan Ismail Petra Airport,quarantine_airport,16,3,ppe
+TGG,Sultan Mahmud Airport,relay_airport,21,2,vaccines|ppe
+AOR,Sultan Abdul Halim Airport,regional_airport,15,2,test_kits
+MYY,Miri Airport,air_cargo_hub,59,2,ppe|oxygen
+SBW,Sibu Airport,relay_airport,122,2,vaccines|test_kits
+SDK,Sandakan Airport,quarantine_airport,46,3,ventilators|ppe
+SZB,Sultan Abdul Aziz Shah Airport,air_cargo_hub,89,4,vaccines|ppe
+LBU,Labuan Airport,relay_airport,101,1,test_kits|oxygen
